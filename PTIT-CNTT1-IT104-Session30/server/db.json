@@ -1,0 +1,19 @@
+{
+  "jobs": [
+    {
+      "job": "Quét Nhà",
+      "isComplete": false,
+      "id": 1
+    },
+    {
+      "job": "Rửa bát",
+      "isComplete": true,
+      "id": 2
+    },
+    {
+      "job": "Code",
+      "isComplete": false,
+      "id": 3
+    }
+  ]
+}
